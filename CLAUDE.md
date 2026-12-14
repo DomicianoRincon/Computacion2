@@ -148,7 +148,7 @@ Toda valla cercada **debe declarar lenguaje** (` ```java `, nunca ` ``` ` a seca
 #### Diagramas interactivos
 
 Lo que se entiende tocando va en un bloque ` ```interactive `, cuyo cuerpo es `<id> [opciones]`.
-Se portó desde FlutterLearning el 2026-10-20: `InteractiveBlock.jsx` y la línea de
+Se portó desde AppMoviles el 2026-10-20: `InteractiveBlock.jsx` y la línea de
 `LessonParser.jsx` son copia literal, salvo que aquí el registro `SIMS` se arma en
 `InteractiveBlock.jsx` juntando cuatro archivos de `src/components/interactive/`:
 `springSecuritySims.js` (CSS prefijado con `.jsim`), `agentSims.js` (`.asim`), `skillSims.js`
@@ -390,4 +390,4 @@ cuatro pasadas entró.
 Computación en Internet II y Seminario, y guarda todo en el proyecto Firebase
 `computacion-fcc47`. Cualquier cambio se hace una vez y se copia literal a los tres
 repos. Detalle en la sección «Agenda común de presentaciones» del `CLAUDE.md` de
-`CoursesPlatform/`.
+`Docencia/`.
