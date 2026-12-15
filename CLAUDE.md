@@ -390,4 +390,4 @@ cuatro pasadas entró.
 Computación en Internet II y Seminario, y guarda todo en el proyecto Firebase
 `computacion-fcc47`. Cualquier cambio se hace una vez y se copia literal a los tres
 repos. Detalle en la sección «Agenda común de presentaciones» del `CLAUDE.md` de
-`~/Proyectos/Docencia`.
+`~/Proyectos/Profesor`.
